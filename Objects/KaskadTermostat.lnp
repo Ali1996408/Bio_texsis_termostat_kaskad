@@ -1,0 +1,20 @@
+--cpu Cortex-M3
+".\objects\main.o"
+".\objects\init.o"
+".\objects\statekey.o"
+".\objects\acp.o"
+".\objects\indicator.o"
+"C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Lib\ARM\arm_cortexM3l_math.lib"
+".\objects\startup_mdr32f9qx.o"
+".\objects\system_mdr32f9qx.o"
+".\objects\mdr32f9qx_adc.o"
+".\objects\mdr32f9qx_bkp.o"
+".\objects\mdr32f9qx_dma.o"
+".\objects\mdr32f9qx_eeprom.o"
+".\objects\mdr32f9qx_port.o"
+".\objects\mdr32f9qx_rst_clk.o"
+".\objects\mdr32f9qx_timer.o"
+--strict --scatter ".\Objects\KaT.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\KaskadTermostat.map" -o .\Objects\KaskadTermostat.axf
